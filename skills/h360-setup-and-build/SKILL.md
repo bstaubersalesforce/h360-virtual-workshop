@@ -48,9 +48,10 @@ Recommend one direction and explain why in two sentences. Keep the scope to some
 
 1. In Setup, find **MCP Servers** (under API Catalog) and activate the Headless 360 server. Confirm its current name and status in the documentation.
 2. Create an **External Client App** with: OAuth on, the authorization code and credentials flow on, **both** callback URLs (the Claude web callback and the local loopback callback), exactly two scopes (the MCP API scope and refresh token or offline access), PKCE on, and **JWT-based access tokens for named users on**. The JWT option is the most common silent failure.
-3. Copy the **Consumer Key** only. Use an incognito window if revealing it fails.
-4. Add the server in Claude Code with a static client ID and the exact endpoint, with no trailing slash. Salesforce-hosted MCP does not support dynamic client registration.
-5. Authenticate in `/mcp`, then run **one real read** of the partner's own object. Success means real org data comes back.
+3. Tell the user a new app can take **up to 30 minutes** to become usable. Note that an External Client App cannot be created in a scratch org through Setup, so prefer a Partner Developer Edition org.
+4. Copy the **Consumer Key** only. Use an incognito window if revealing it fails.
+5. Add the server in Claude Code with a static client ID and the exact endpoint, with no trailing slash. Sandbox and scratch orgs insert `/sandbox/` after `v1/`. Salesforce-hosted MCP does not support dynamic client registration.
+6. Authenticate in `/mcp`, then run **one real read** of the partner's own object. Success means real org data comes back.
 
 ## Phase 3b: MCP In (Agentforce uses the partner's MCP server)
 

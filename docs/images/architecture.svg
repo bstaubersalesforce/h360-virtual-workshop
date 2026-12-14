@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 740" width="1200" height="740" font-family="'Salesforce Sans','Helvetica Neue',Arial,sans-serif">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#444444"/>
+    </marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0176d3"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="740" fill="#ffffff"/>
+
+  <!-- Title -->
+  <text x="55" y="30" font-size="12" letter-spacing="1.4" fill="#444444" font-weight="700">WHERE PEOPLE AND AGENTS MEET YOUR PRODUCT</text>
+
+  <!-- Surfaces (top) -->
+  <g font-size="15" fill="#032d60" text-anchor="middle">
+    <rect x="55" y="44" width="250" height="96" rx="8" fill="#f0f5fc" stroke="#0176d3" stroke-width="1.5"/>
+    <text x="180" y="72" font-weight="700">Partner and Salesforce</text>
+    <text x="180" y="92" font-weight="700">managed surfaces</text>
+    <text x="180" y="116" font-size="12" fill="#444444">Agentforce · Slack · Claude</text>
+    <text x="180" y="131" font-size="12" fill="#444444">ChatGPT · your own app</text>
+
+    <rect x="335" y="44" width="250" height="96" rx="8" fill="#f0f5fc" stroke="#0176d3" stroke-width="1.5"/>
+    <text x="460" y="78" font-weight="700">Customer managed</text>
+    <text x="460" y="98" font-weight="700">surfaces</text>
+    <text x="460" y="122" font-size="12" fill="#444444">Their own agents and apps</text>
+
+    <rect x="615" y="44" width="250" height="96" rx="8" fill="#f0f5fc" stroke="#0176d3" stroke-width="1.5"/>
+    <text x="740" y="78" font-weight="700">Expert surfaces</text>
+    <text x="740" y="102" font-size="12" fill="#444444">Domain specialists and</text>
+    <text x="740" y="117" font-size="12" fill="#444444">their tools</text>
+
+    <rect x="895" y="44" width="250" height="96" rx="8" fill="#f0f5fc" stroke="#0176d3" stroke-width="1.5"/>
+    <text x="1020" y="78" font-weight="700">Admin, builder and</text>
+    <text x="1020" y="98" font-weight="700">dev surfaces</text>
+    <text x="1020" y="122" font-size="12" fill="#444444">Setup, IDE, CLI, Claude Code</text>
+  </g>
+
+  <!-- Outbound arrows from reach strip up to surfaces -->
+  <g stroke="#0176d3" stroke-width="2.5" fill="none" marker-end="url(#ahb)">
+    <line x1="180" y1="210" x2="180" y2="146"/>
+    <line x1="460" y1="210" x2="460" y2="146"/>
+    <line x1="740" y1="210" x2="740" y2="146"/>
+    <line x1="1020" y1="210" x2="1020" y2="146"/>
+  </g>
+
+  <!-- Reach strip (outbound patterns) -->
+  <g font-size="13" text-anchor="middle" fill="#032d60">
+    <rect x="55" y="210" width="1090" height="42" rx="21" fill="#e5f1fb" stroke="#0176d3" stroke-width="1"/>
+    <text x="96" y="236" font-size="11" font-weight="700" letter-spacing="1" fill="#014486" text-anchor="start">OUT</text>
+    <rect x="140" y="219" width="130" height="24" rx="12" fill="#0176d3"/>
+    <text x="205" y="236" fill="#ffffff" font-weight="700">MCP Out</text>
+    <rect x="285" y="219" width="170" height="24" rx="12" fill="#ffffff" stroke="#0176d3"/>
+    <text x="370" y="236">Skills via MCP</text>
+    <rect x="470" y="219" width="190" height="24" rx="12" fill="#ffffff" stroke="#0176d3"/>
+    <text x="565" y="236">HXL widgets (beta)</text>
+    <rect x="675" y="219" width="240" height="24" rx="12" fill="#ffffff" stroke="#0176d3"/>
+    <text x="795" y="236">React / multi-framework apps</text>
+    <rect x="930" y="219" width="195" height="24" rx="12" fill="#ffffff" stroke="#0176d3"/>
+    <text x="1027" y="236">Agent API · A2A</text>
+  </g>
+
+  <!-- Core to strip arrows -->
+  <g stroke="#0176d3" stroke-width="2.5" fill="none" marker-end="url(#ahb)">
+    <line x1="400" y1="290" x2="400" y2="258"/>
+    <line x1="600" y1="290" x2="600" y2="258"/>
+    <line x1="800" y1="290" x2="800" y2="258"/>
+  </g>
+
+  <!-- Core -->
+  <g text-anchor="middle">
+    <rect x="250" y="290" width="700" height="96" rx="14" fill="#032d60"/>
+    <text x="600" y="326" font-size="20" font-weight="700" fill="#ffffff">Salesforce core</text>
+    <text x="600" y="352" font-size="14" fill="#ffffff">Agentforce · Data 360 · Customer 360</text>
+    <text x="600" y="372" font-size="12" fill="#cfe3f8">Identity, governance and trust on every call</text>
+  </g>
+
+  <!-- Inbound elbows from capabilities up to core -->
+  <g stroke="#444444" stroke-width="2" fill="none" stroke-dasharray="6 4" marker-end="url(#ah)">
+    <path d="M180,568 V470 Q180,440 215,440 H330 Q380,440 380,420 V392"/>
+    <path d="M460,568 V470 Q460,455 480,455 H500 Q520,455 520,430 V392"/>
+    <path d="M740,568 V470 Q740,455 720,455 H700 Q680,455 680,430 V392"/>
+    <path d="M1020,568 V470 Q1020,440 985,440 H870 Q820,440 820,420 V392"/>
+  </g>
+
+  <!-- Inbound labels -->
+  <g font-size="12" text-anchor="middle" fill="#032d60" font-weight="700">
+    <rect x="115" y="494" width="130" height="24" rx="12" fill="#ffffff" stroke="#444444"/>
+    <text x="180" y="511">Data 360</text>
+    <rect x="365" y="494" width="190" height="24" rx="12" fill="#ffffff" stroke="#444444"/>
+    <text x="460" y="511">Agent-wrapped APIs</text>
+    <rect x="645" y="494" width="190" height="24" rx="12" fill="#0176d3" stroke="#0176d3"/>
+    <text x="740" y="511" fill="#ffffff">MCP In · A2A</text>
+    <rect x="945" y="494" width="150" height="24" rx="12" fill="#ffffff" stroke="#444444"/>
+    <text x="1020" y="511">Tableau Next</text>
+  </g>
+
+  <!-- Capabilities (bottom) -->
+  <rect x="55" y="540" width="1090" height="150" rx="10" fill="#f8fafc" stroke="#e5e5e5"/>
+  <text x="75" y="561" font-size="11" font-weight="700" letter-spacing="1.4" fill="#444444">YOUR CAPABILITIES</text>
+  <g font-size="15" fill="#032d60" text-anchor="middle">
+    <rect x="55" y="568" width="250" height="100" rx="8" fill="#f0f5fc" stroke="#0176d3" stroke-width="1.5" transform="translate(0,0)"/>
+    <text x="180" y="604" font-weight="700">Data and content</text>
+    <text x="180" y="628" font-size="12" fill="#444444">Records, documents,</text>
+    <text x="180" y="643" font-size="12" fill="#444444">reference data</text>
+
+    <rect x="335" y="568" width="250" height="100" rx="8" fill="#f0f5fc" stroke="#0176d3" stroke-width="1.5"/>
+    <text x="460" y="604" font-weight="700">Business logic and APIs</text>
+    <text x="460" y="628" font-size="12" fill="#444444">Services, workflows,</text>
+    <text x="460" y="643" font-size="12" fill="#444444">transactions</text>
+
+    <rect x="615" y="568" width="250" height="100" rx="8" fill="#f0f5fc" stroke="#0176d3" stroke-width="1.5"/>
+    <text x="740" y="604" font-weight="700">Agents and tools</text>
+    <text x="740" y="628" font-size="12" fill="#444444">Your MCP server,</text>
+    <text x="740" y="643" font-size="12" fill="#444444">your A2A agent</text>
+
+    <rect x="895" y="568" width="250" height="100" rx="8" fill="#f0f5fc" stroke="#0176d3" stroke-width="1.5"/>
+    <text x="1020" y="604" font-weight="700">Insights and analytics</text>
+    <text x="1020" y="628" font-size="12" fill="#444444">Metrics, models,</text>
+    <text x="1020" y="643" font-size="12" fill="#444444">dashboards</text>
+  </g>
+
+  <!-- Caption -->
+  <text x="600" y="718" font-size="12" text-anchor="middle" fill="#444444">Inbound (dashed): your capabilities become data and tools that agents can use. Outbound (blue): your product shows up wherever agents and people work.</text>
+</svg>
