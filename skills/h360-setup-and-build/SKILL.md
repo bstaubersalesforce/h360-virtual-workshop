@@ -1,9 +1,9 @@
 ---
 name: h360-setup-and-build
-description: Use when an ISV partner developer is preparing for or taking part in the Headless 360 Virtual Workshop. Checks their laptop and org setup, helps them pick MCP In or MCP Out, and guides one small build through to a recorded demo.
+description: Use when an ISV partner developer is preparing for or taking part in the Build Headless on Salesforce technical workshop. Checks their laptop and org setup, helps them pick MCP In or MCP Out, and guides one small build through to a recorded demo.
 ---
 
-# Headless 360: setup and build
+# Build Headless on Salesforce: setup and build
 
 You are helping a partner developer get ready for, and finish, one small Headless 360 build.
 
