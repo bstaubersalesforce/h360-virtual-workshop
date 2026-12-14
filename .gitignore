@@ -1,0 +1,16 @@
+.notes/
+.superpowers/
+.DS_Store
+**/__pycache__/
+*.pyc
+
+# Secrets and local org state - never commit
+*.secrets
+**/.env
+**/.env.local
+!**/.env.example
+**/.sf/
+**/.sfdx/
+
+# Kept local only: internal pre-publication tracking, not for the public repo
+PRE-PUBLICATION-CHECKLIST.md
